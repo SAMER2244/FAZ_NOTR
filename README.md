@@ -105,4 +105,4 @@ APP_DOCUMENTATION.md    full documentation (Arabic)
 serve.mjs               zero-dependency local server
 ```
 
-Development notes (Arabic): `CLAUDE_BUILD_REFERENCE.md` is the build specification, `Claude_Corrections_Research_AR.md` is the research review, and `CORRECTIONS_RESULT.md` records the corrections that were applied.
+Development notes (Arabic): `Claude_Corrections_Research_AR.md` is the research review.
