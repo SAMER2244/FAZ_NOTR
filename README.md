@@ -102,7 +102,6 @@ docs/                   status report, question list, wording list (Arabic / Tur
 tools/                  extraction, tests, document generators
 *.xlsx, Kabin_Olcumleri_ve_Simulasyon.md   research source files
 APP_DOCUMENTATION.md    full documentation (Arabic)
-Project_Report_AR.md    project report draft (Arabic)
 serve.mjs               zero-dependency local server
 ```
 
