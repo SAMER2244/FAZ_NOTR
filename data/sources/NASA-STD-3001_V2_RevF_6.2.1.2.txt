@@ -1,0 +1,87 @@
+NASA-STD-3001, Volume 2, Revision F (Approved: 2026-07-14) — excerpt, section 6.2.1.2 and Table 6.2-1.
+Source: https://www.nasa.gov/wp-content/uploads/2025/05/nasa-std-3001-vol-2.pdf (retrieved 2026-11-15, text extracted with pdftotext -layout).
+NASA technical standard (U.S. Government work). Kept verbatim for internal traceability; not shown in the app.
+----
+
+6.2.1.2    O2 Partial Pressure Range for Crew Exposure
+
+[V2 6003] The system shall maintain inspired oxygen partial pressure (PIO2) in accordance with
+Table 6.2-1—Inspired Oxygen Partial Pressure Exposure Ranges.
+
+[Rationale: For all systems, the range of ambient dry-gas ppO2 is to be considered in the context of
+PIO2. Since physiological limits for hypoxic (and hyperoxic) exposure during spaceflight are
+unknown, systems designed for humans are to be normoxic unless strong rationale is provided for
+an alternative suggestion. For confined and enclosed spaces at sea level, the Occupational Safety
+and Health Administration (OSHA) defines oxygen-deficient atmosphere as <19.5% oxygen by
+volume, and oxygen-enriched atmosphere as >23.5% oxygen by volume (Electronic Code of
+
+
+
+Federal Regulations, 1910.146(b)(3), current through July 29, 2021) with a correlating normoxic
+PIO2 range between 139-168 mmHg. The OSHA-enriched atmospheric limit is more applicable to
+material flammability than human hyperoxic limit. Hyperoxia limits are provided to allow needed
+prebreathe and if necessary, DCS treatment. It is generally accepted that there are no medical or
+performance issues with constant exposure to one-half an atmosphere of O2 partial pressure
+(Clarke, J.M., Oxygen Toxicity [Chapter 6]. The Physiology and Medicine of Diving [4th ed],
+Bennett, P.B., Elliott, D.H. [eds]. W.B. Saunders Company Ltd: Philadelphia, 1993, pp. 153-69);
+this is a ppO2 of 7.35 psia, or 380 mmHg, or as PIO2, it is 333 mmHg. NASA operates the
+extravehicular mobility unit (EMU) at 4.3 psia with 100% O2, so this is a ppO2 of 222 mmHg; or as
+PIO2, it would be 175 mmHg, and there are no performance or medical issues to date with this
+limit. A practical and defensible hyperoxic exposure limit would be a PIO2 of 333 mmHg with the
+assumption that adaptations to microgravity do not modify this terrestrial limit. As far as a hypoxic
+limit, it has been shown that a mildly hypoxic vehicle system atmosphere as part of a
+denitrogenation protocol to reduce the risk of DCS is advantageous during spaceflight (e.g., Space
+Shuttle 10.2 psia/26.5% O2), as well as recommended by the Exploration Atmospheres Working
+Group and endorsed by Human Exploration and Operations Mission Directorate (Exploration
+Atmospheres, HEOMD memo, February 2013). There is no indication on Earth that living and
+working with chronic PIO2 of 127 mmHg degrades health or performance. There are no indications
+or predictions based on limited past experience that extending exposure time with PIO2 of 127
+mmHg in micro or partial gravity past 7 days leads to degradation of health or performance in
+otherwise healthy astronauts. There is no opportunity to collect data in microgravity with PIO2 of
+127 mmHg to cover the durations of Exploration Class missions, so a health monitoring and
+mitigation plan is required to implement this condition. These guiding PIO2 values may change as
+further research yields information to better define the physiological limits and acceptable duration
+for an alternative spaceflight system environment.]
+
+
+
+
+
+                         Table 6.2-1—Inspired Oxygen Partial Pressure Exposure Ranges
+                                     Inspired O2 partial pressure
+                                      𝐏𝐏𝐈𝐈 𝐎𝐎𝟐𝟐 = (𝐏𝐏𝐏𝐏 − 𝟒𝟒𝟒𝟒) ∗ 𝐅𝐅𝐈𝐈 𝐎𝐎𝟐𝟐
+                                    Short-
+                         Indefinite  Term
+                Normoxia Hyperoxia Hyperoxia
+                 Target    Upper    Upper
+                 Range     Limit     Limit                               Mild Hypoxia Lower Limit
+PIO2
+                  145-155            356              791                                           127****
+(mmHg)
+PIO2 (psia)      2.80-3.00           6.89          15.30***                                        2.46****
+Acceptable
+                 Indefinite       Indefinite      6-9 Hours*                            Indefinite with monitoring**
+Duration
+                                  EVA and
+                                                      O2
+                Habitat and        Cabin
+                                                  Prebreathe            EVA Preparation (ISS Campout, Shuttle 10.2, Exploration
+Examples         Spacesuit       Depress In-
+                                                   for EVA                      Atmosphere of 8.2 psia and 34% O2)
+                Minimum             Suit
+                                                  Preparation
+                                  Survival
+[Transcription of the formula shown above in the table image (not original text): PIO2 = (PB − 47) * FIO2]
+PB – Ambient Barometric Pressure (mmHg)
+FI – Fractional concentration of inspired oxygen
+FIO2 – The dry-gas decimal fraction of ambient O2
+*From Johnson Procedural Requirements (JPR) 1830.6 (Requirements Applicable to Personnel Participating in Diving, Hyper/Hypobaric
+   Chambers, and Pressurized Suit Operations). Page 15, subsection 4.2: Limitations during Oxygen Breathing,” shows the limits for
+   prebreathe in a spacesuit. The limit is nine hours when that is the only exposure to enriched O2 in a 48-hour period. The limit is six hours
+   when it is the only exposure to enriched O2 in a 24-hour period and also states that consecutive daily exposures are not to exceed five
+   consecutive days.
+**There is no opportunity to collect data in microgravity with PIO2 of 127 mmHg to cover the durations of Exploration Class missions, so a
+   health monitoring and mitigation plan are required to implement this condition
+***This PIO2 may be exceeded during DCS treatment.
+**** 1-hour time-weighted average with an absolute lower limit for the minimum hypoxia range of 122 mmHg/2.36 psia
+

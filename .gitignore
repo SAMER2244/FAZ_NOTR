@@ -1,0 +1,31 @@
+# Local tool and editor settings
+.claude/
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office lock / temp files
+~$*
+.~lock.*#
+
+# Dependencies, logs, temp output
+node_modules/
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
